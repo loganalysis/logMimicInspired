@@ -1,0 +1,28 @@
+detectors:
+  bilstm:
+    enabled: true
+    hidden_size: 256
+    num_layers: 2
+  cnn:
+    enabled: true
+    num_filters: 128
+    filter_sizes: [3, 4, 5]
+  protonet:
+    enabled: true
+    prototype_size: 64
+
+arbitration:
+  voting_strategy: 'weighted'
+  confidence_decay: 0.9
+  heterogeneity_weight: 0.5
+
+training:
+  batch_size: 32
+  num_epochs: 10
+  k_shot: [1, 2, 5, 10]
+
+dataset:
+  name: 'HDFS'
+  path: './datasets/HDFS'
+  window_size: 20
+  stride: 10

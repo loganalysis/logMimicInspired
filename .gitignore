@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+datasets/
+data/raw/
+outputs/*.tmp
+*.log
+!data/sample_logs/**/*.log
+

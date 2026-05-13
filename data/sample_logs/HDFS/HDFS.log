@@ -1,0 +1,3 @@
+081109 203518 143 INFO dfs.DataNode$DataXceiver: Receiving block blk_1 src: /127.0.0.1 dest: /127.0.0.1
+081109 203519 144 INFO dfs.DataNode$DataXceiver: Receiving block blk_2 src: /127.0.0.1 dest: /127.0.0.1
+

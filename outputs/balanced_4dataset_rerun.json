@@ -1,0 +1,1979 @@
+{
+  "experiment_info": {
+    "k_shot": 5,
+    "seeds": [
+      42,
+      123,
+      456
+    ],
+    "test_size": 200,
+    "datasets": [
+      "HDFS",
+      "BGL",
+      "OpenStack",
+      "Hadoop"
+    ]
+  },
+  "original": {
+    "HDFS": {
+      "f1_mean": 0.5866100674656222,
+      "f1_std": 0.05382473092183714,
+      "improvement_mean": -0.011762606227145533,
+      "details": [
+        {
+          "dataset": "HDFS",
+          "k_shot": 5,
+          "seed": 42,
+          "test_size": 200,
+          "use_balanced": false,
+          "train_class_counts": {
+            "0": 390681,
+            "1": 11862
+          },
+          "baselines": {
+            "DeepLog": {
+              "precision": 0.5652173913043478,
+              "recall": 0.13,
+              "f1": 0.21138211382113822,
+              "accuracy": 0.515,
+              "false_alarm_rate": 0.1
+            },
+            "LogAnomaly": {
+              "precision": 0.5,
+              "recall": 0.7,
+              "f1": 0.5833333333333334,
+              "accuracy": 0.5,
+              "false_alarm_rate": 0.7
+            },
+            "LogRobust": {
+              "precision": 0.5153374233128835,
+              "recall": 0.84,
+              "f1": 0.6387832699619772,
+              "accuracy": 0.525,
+              "false_alarm_rate": 0.79
+            }
+          },
+          "our_method": {
+            "single_detectors": {
+              "protonet": {
+                "precision": 0.45454545454545453,
+                "recall": 0.55,
+                "f1": 0.497737556561086,
+                "accuracy": 0.445,
+                "false_alarm_rate": 0.66
+              },
+              "bilstm": {
+                "precision": 0.36046511627906974,
+                "recall": 0.31,
+                "f1": 0.3333333333333333,
+                "accuracy": 0.38,
+                "false_alarm_rate": 0.55
+              },
+              "cnn": {
+                "precision": 0.5,
+                "recall": 0.73,
+                "f1": 0.5934959349593496,
+                "accuracy": 0.5,
+                "false_alarm_rate": 0.73
+              }
+            },
+            "best_single": {
+              "name": "cnn",
+              "f1": 0.5934959349593496
+            },
+            "selective_ensemble": {
+              "precision": 0.45112781954887216,
+              "recall": 0.6,
+              "f1": 0.5150214592274678,
+              "accuracy": 0.435,
+              "false_alarm_rate": 0.73
+            }
+          },
+          "comparison": {
+            "best_sota_f1": 0.6387832699619772,
+            "best_sota_name": "LogRobust",
+            "improvement_vs_sota": -0.12376181073450943
+          }
+        },
+        {
+          "dataset": "HDFS",
+          "k_shot": 5,
+          "seed": 123,
+          "test_size": 200,
+          "use_balanced": false,
+          "train_class_counts": {
+            "0": 390694,
+            "1": 11849
+          },
+          "baselines": {
+            "DeepLog": {
+              "precision": 0.6923076923076923,
+              "recall": 0.18,
+              "f1": 0.2857142857142857,
+              "accuracy": 0.55,
+              "false_alarm_rate": 0.08
+            },
+            "LogAnomaly": {
+              "precision": 0.7361111111111112,
+              "recall": 0.53,
+              "f1": 0.6162790697674418,
+              "accuracy": 0.67,
+              "false_alarm_rate": 0.19
+            },
+            "LogRobust": {
+              "precision": 0.4777777777777778,
+              "recall": 0.43,
+              "f1": 0.45263157894736844,
+              "accuracy": 0.48,
+              "false_alarm_rate": 0.47
+            }
+          },
+          "our_method": {
+            "single_detectors": {
+              "protonet": {
+                "precision": 0.4953271028037383,
+                "recall": 0.53,
+                "f1": 0.5120772946859904,
+                "accuracy": 0.495,
+                "false_alarm_rate": 0.54
+              },
+              "bilstm": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0,
+                "accuracy": 0.5,
+                "false_alarm_rate": 0.0
+              },
+              "cnn": {
+                "precision": 0.9591836734693877,
+                "recall": 0.47,
+                "f1": 0.6308724832214765,
+                "accuracy": 0.725,
+                "false_alarm_rate": 0.02
+              }
+            },
+            "best_single": {
+              "name": "cnn",
+              "f1": 0.6308724832214765
+            },
+            "selective_ensemble": {
+              "precision": 0.9,
+              "recall": 0.45,
+              "f1": 0.6,
+              "accuracy": 0.7,
+              "false_alarm_rate": 0.05
+            }
+          },
+          "comparison": {
+            "best_sota_f1": 0.6162790697674418,
+            "best_sota_name": "LogAnomaly",
+            "improvement_vs_sota": -0.016279069767441867
+          }
+        },
+        {
+          "dataset": "HDFS",
+          "k_shot": 5,
+          "seed": 456,
+          "test_size": 200,
+          "use_balanced": false,
+          "train_class_counts": {
+            "0": 390757,
+            "1": 11786
+          },
+          "baselines": {
+            "DeepLog": {
+              "precision": 0.6666666666666666,
+              "recall": 0.06,
+              "f1": 0.11009174311926606,
+              "accuracy": 0.515,
+              "false_alarm_rate": 0.03
+            },
+            "LogAnomaly": {
+              "precision": 0.6794871794871795,
+              "recall": 0.53,
+              "f1": 0.5955056179775281,
+              "accuracy": 0.64,
+              "false_alarm_rate": 0.25
+            },
+            "LogRobust": {
+              "precision": 0.8181818181818182,
+              "recall": 0.09,
+              "f1": 0.16216216216216217,
+              "accuracy": 0.535,
+              "false_alarm_rate": 0.02
+            }
+          },
+          "our_method": {
+            "single_detectors": {
+              "protonet": {
+                "precision": 0.6020408163265306,
+                "recall": 0.59,
+                "f1": 0.5959595959595959,
+                "accuracy": 0.6,
+                "false_alarm_rate": 0.39
+              },
+              "bilstm": {
+                "precision": 0.36363636363636365,
+                "recall": 0.2,
+                "f1": 0.25806451612903225,
+                "accuracy": 0.425,
+                "false_alarm_rate": 0.35
+              },
+              "cnn": {
+                "precision": 0.7560975609756098,
+                "recall": 0.62,
+                "f1": 0.6813186813186813,
+                "accuracy": 0.71,
+                "false_alarm_rate": 0.2
+              }
+            },
+            "best_single": {
+              "name": "cnn",
+              "f1": 0.6813186813186813
+            },
+            "selective_ensemble": {
+              "precision": 0.7108433734939759,
+              "recall": 0.59,
+              "f1": 0.644808743169399,
+              "accuracy": 0.675,
+              "false_alarm_rate": 0.24
+            }
+          },
+          "comparison": {
+            "best_sota_f1": 0.5955056179775281,
+            "best_sota_name": "LogAnomaly",
+            "improvement_vs_sota": 0.049303125191870856
+          }
+        }
+      ],
+      "per_seed_best_improvement_mean": -0.03024591843669348
+    },
+    "BGL": {
+      "f1_mean": 0.9442931937172775,
+      "f1_std": 0.006071492780868813,
+      "improvement_mean": 0.04766120635592863,
+      "details": [
+        {
+          "dataset": "BGL",
+          "k_shot": 5,
+          "seed": 42,
+          "test_size": 200,
+          "use_balanced": false,
+          "train_class_counts": {
+            "0": 307952,
+            "1": 24405
+          },
+          "baselines": {
+            "DeepLog": {
+              "precision": 0.17647058823529413,
+              "recall": 0.03,
+              "f1": 0.05128205128205128,
+              "accuracy": 0.445,
+              "false_alarm_rate": 0.14
+            },
+            "LogAnomaly": {
+              "precision": 0.9038461538461539,
+              "recall": 0.94,
+              "f1": 0.9215686274509803,
+              "accuracy": 0.92,
+              "false_alarm_rate": 0.1
+            },
+            "LogRobust": {
+              "precision": 0.979381443298969,
+              "recall": 0.95,
+              "f1": 0.9644670050761421,
+              "accuracy": 0.965,
+              "false_alarm_rate": 0.02
+            }
+          },
+          "our_method": {
+            "single_detectors": {
+              "protonet": {
+                "precision": 0.9871794871794872,
+                "recall": 0.77,
+                "f1": 0.8651685393258427,
+                "accuracy": 0.88,
+                "false_alarm_rate": 0.01
+              },
+              "bilstm": {
+                "precision": 1.0,
+                "recall": 0.95,
+                "f1": 0.9743589743589743,
+                "accuracy": 0.975,
+                "false_alarm_rate": 0.0
+              },
+              "cnn": {
+                "precision": 0.9263157894736842,
+                "recall": 0.88,
+                "f1": 0.9025641025641026,
+                "accuracy": 0.905,
+                "false_alarm_rate": 0.07
+              }
+            },
+            "best_single": {
+              "name": "bilstm",
+              "f1": 0.9743589743589743
+            },
+            "selective_ensemble": {
+              "precision": 1.0,
+              "recall": 0.91,
+              "f1": 0.9528795811518325,
+              "accuracy": 0.955,
+              "false_alarm_rate": 0.0
+            }
+          },
+          "comparison": {
+            "best_sota_f1": 0.9644670050761421,
+            "best_sota_name": "LogRobust",
+            "improvement_vs_sota": -0.01158742392430967
+          }
+        },
+        {
+          "dataset": "BGL",
+          "k_shot": 5,
+          "seed": 123,
+          "test_size": 200,
+          "use_balanced": false,
+          "train_class_counts": {
+            "0": 307835,
+            "1": 24522
+          },
+          "baselines": {
+            "DeepLog": {
+              "precision": 0.5606060606060606,
+              "recall": 0.74,
+              "f1": 0.6379310344827587,
+              "accuracy": 0.58,
+              "false_alarm_rate": 0.58
+            },
+            "LogAnomaly": {
+              "precision": 1.0,
+              "recall": 0.25,
+              "f1": 0.4,
+              "accuracy": 0.625,
+              "false_alarm_rate": 0.0
+            },
+            "LogRobust": {
+              "precision": 0.8818181818181818,
+              "recall": 0.97,
+              "f1": 0.9238095238095239,
+              "accuracy": 0.92,
+              "false_alarm_rate": 0.13
+            }
+          },
+          "our_method": {
+            "single_detectors": {
+              "protonet": {
+                "precision": 0.8888888888888888,
+                "recall": 0.96,
+                "f1": 0.9230769230769231,
+                "accuracy": 0.92,
+                "false_alarm_rate": 0.12
+              },
+              "bilstm": {
+                "precision": 1.0,
+                "recall": 0.9,
+                "f1": 0.9473684210526315,
+                "accuracy": 0.95,
+                "false_alarm_rate": 0.0
+              },
+              "cnn": {
+                "precision": 0.9509803921568627,
+                "recall": 0.97,
+                "f1": 0.9603960396039604,
+                "accuracy": 0.96,
+                "false_alarm_rate": 0.05
+              }
+            },
+            "best_single": {
+              "name": "cnn",
+              "f1": 0.9603960396039604
+            },
+            "selective_ensemble": {
+              "precision": 0.94,
+              "recall": 0.94,
+              "f1": 0.94,
+              "accuracy": 0.94,
+              "false_alarm_rate": 0.06
+            }
+          },
+          "comparison": {
+            "best_sota_f1": 0.9238095238095239,
+            "best_sota_name": "LogRobust",
+            "improvement_vs_sota": 0.01619047619047609
+          }
+        },
+        {
+          "dataset": "BGL",
+          "k_shot": 5,
+          "seed": 456,
+          "test_size": 200,
+          "use_balanced": false,
+          "train_class_counts": {
+            "0": 307904,
+            "1": 24453
+          },
+          "baselines": {
+            "DeepLog": {
+              "precision": 0.25,
+              "recall": 0.02,
+              "f1": 0.037037037037037035,
+              "accuracy": 0.48,
+              "false_alarm_rate": 0.06
+            },
+            "LogAnomaly": {
+              "precision": 0.8205128205128205,
+              "recall": 0.96,
+              "f1": 0.8847926267281107,
+              "accuracy": 0.875,
+              "false_alarm_rate": 0.21
+            },
+            "LogRobust": {
+              "precision": 0.673469387755102,
+              "recall": 0.99,
+              "f1": 0.8016194331983806,
+              "accuracy": 0.755,
+              "false_alarm_rate": 0.48
+            }
+          },
+          "our_method": {
+            "single_detectors": {
+              "protonet": {
+                "precision": 0.8461538461538461,
+                "recall": 0.99,
+                "f1": 0.9124423963133641,
+                "accuracy": 0.905,
+                "false_alarm_rate": 0.18
+              },
+              "bilstm": {
+                "precision": 0.9893617021276596,
+                "recall": 0.93,
+                "f1": 0.9587628865979382,
+                "accuracy": 0.96,
+                "false_alarm_rate": 0.01
+              },
+              "cnn": {
+                "precision": 0.8771929824561403,
+                "recall": 1.0,
+                "f1": 0.9345794392523364,
+                "accuracy": 0.93,
+                "false_alarm_rate": 0.14
+              }
+            },
+            "best_single": {
+              "name": "bilstm",
+              "f1": 0.9587628865979382
+            },
+            "selective_ensemble": {
+              "precision": 0.94,
+              "recall": 0.94,
+              "f1": 0.94,
+              "accuracy": 0.94,
+              "false_alarm_rate": 0.06
+            }
+          },
+          "comparison": {
+            "best_sota_f1": 0.8847926267281107,
+            "best_sota_name": "LogAnomaly",
+            "improvement_vs_sota": 0.05520737327188929
+          }
+        }
+      ],
+      "per_seed_best_improvement_mean": 0.01993680851268524
+    },
+    "OpenStack": {
+      "f1_mean": 0.9983416252072969,
+      "f1_std": 0.0023452961233384555,
+      "improvement_mean": 0.05045150909288176,
+      "details": [
+        {
+          "dataset": "OpenStack",
+          "k_shot": 5,
+          "seed": 42,
+          "test_size": 200,
+          "use_balanced": false,
+          "train_class_counts": {
+            "0": 13263,
+            "1": 1283
+          },
+          "baselines": {
+            "DeepLog": {
+              "precision": 0.5063291139240507,
+              "recall": 0.8,
+              "f1": 0.6201550387596899,
+              "accuracy": 0.51,
+              "false_alarm_rate": 0.78
+            },
+            "LogAnomaly": {
+              "precision": 0.7592592592592593,
+              "recall": 0.41,
+              "f1": 0.5324675324675324,
+              "accuracy": 0.64,
+              "false_alarm_rate": 0.13
+            },
+            "LogRobust": {
+              "precision": 0.8333333333333334,
+              "recall": 1.0,
+              "f1": 0.9090909090909091,
+              "accuracy": 0.9,
+              "false_alarm_rate": 0.2
+            }
+          },
+          "our_method": {
+            "single_detectors": {
+              "protonet": {
+                "precision": 0.9900990099009901,
+                "recall": 1.0,
+                "f1": 0.9950248756218906,
+                "accuracy": 0.995,
+                "false_alarm_rate": 0.01
+              },
+              "bilstm": {
+                "precision": 0.8620689655172413,
+                "recall": 1.0,
+                "f1": 0.9259259259259259,
+                "accuracy": 0.92,
+                "false_alarm_rate": 0.16
+              },
+              "cnn": {
+                "precision": 0.8103448275862069,
+                "recall": 0.94,
+                "f1": 0.8703703703703703,
+                "accuracy": 0.86,
+                "false_alarm_rate": 0.22
+              }
+            },
+            "best_single": {
+              "name": "protonet",
+              "f1": 0.9950248756218906
+            },
+            "selective_ensemble": {
+              "precision": 0.9900990099009901,
+              "recall": 1.0,
+              "f1": 0.9950248756218906,
+              "accuracy": 0.995,
+              "false_alarm_rate": 0.01
+            }
+          },
+          "comparison": {
+            "best_sota_f1": 0.9090909090909091,
+            "best_sota_name": "LogRobust",
+            "improvement_vs_sota": 0.08593396653098151
+          }
+        },
+        {
+          "dataset": "OpenStack",
+          "k_shot": 5,
+          "seed": 123,
+          "test_size": 200,
+          "use_balanced": false,
+          "train_class_counts": {
+            "0": 13230,
+            "1": 1316
+          },
+          "baselines": {
+            "DeepLog": {
+              "precision": 0.4425287356321839,
+              "recall": 0.77,
+              "f1": 0.5620437956204379,
+              "accuracy": 0.4,
+              "false_alarm_rate": 0.97
+            },
+            "LogAnomaly": {
+              "precision": 0.9629629629629629,
+              "recall": 0.26,
+              "f1": 0.4094488188976378,
+              "accuracy": 0.625,
+              "false_alarm_rate": 0.01
+            },
+            "LogRobust": {
+              "precision": 0.8771929824561403,
+              "recall": 1.0,
+              "f1": 0.9345794392523364,
+              "accuracy": 0.93,
+              "false_alarm_rate": 0.14
+            }
+          },
+          "our_method": {
+            "single_detectors": {
+              "protonet": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "accuracy": 1.0,
+                "false_alarm_rate": 0.0
+              },
+              "bilstm": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "accuracy": 1.0,
+                "false_alarm_rate": 0.0
+              },
+              "cnn": {
+                "precision": 0.9174311926605505,
+                "recall": 1.0,
+                "f1": 0.9569377990430622,
+                "accuracy": 0.955,
+                "false_alarm_rate": 0.09
+              }
+            },
+            "best_single": {
+              "name": "protonet",
+              "f1": 1.0
+            },
+            "selective_ensemble": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0,
+              "false_alarm_rate": 0.0
+            }
+          },
+          "comparison": {
+            "best_sota_f1": 0.9345794392523364,
+            "best_sota_name": "LogRobust",
+            "improvement_vs_sota": 0.06542056074766356
+          }
+        },
+        {
+          "dataset": "OpenStack",
+          "k_shot": 5,
+          "seed": 456,
+          "test_size": 200,
+          "use_balanced": false,
+          "train_class_counts": {
+            "0": 13242,
+            "1": 1304
+          },
+          "baselines": {
+            "DeepLog": {
+              "precision": 0.5,
+              "recall": 0.87,
+              "f1": 0.635036496350365,
+              "accuracy": 0.5,
+              "false_alarm_rate": 0.87
+            },
+            "LogAnomaly": {
+              "precision": 0.6024096385542169,
+              "recall": 1.0,
+              "f1": 0.7518796992481203,
+              "accuracy": 0.67,
+              "false_alarm_rate": 0.66
+            },
+            "LogRobust": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0,
+              "false_alarm_rate": 0.0
+            }
+          },
+          "our_method": {
+            "single_detectors": {
+              "protonet": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "accuracy": 1.0,
+                "false_alarm_rate": 0.0
+              },
+              "bilstm": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "accuracy": 1.0,
+                "false_alarm_rate": 0.0
+              },
+              "cnn": {
+                "precision": 0.782608695652174,
+                "recall": 0.9,
+                "f1": 0.8372093023255814,
+                "accuracy": 0.825,
+                "false_alarm_rate": 0.25
+              }
+            },
+            "best_single": {
+              "name": "protonet",
+              "f1": 1.0
+            },
+            "selective_ensemble": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0,
+              "false_alarm_rate": 0.0
+            }
+          },
+          "comparison": {
+            "best_sota_f1": 1.0,
+            "best_sota_name": "LogRobust",
+            "improvement_vs_sota": 0.0
+          }
+        }
+      ],
+      "per_seed_best_improvement_mean": 0.05045150909288169
+    },
+    "Hadoop": {
+      "f1_mean": 0.7290257946169728,
+      "f1_std": 0.034254340390419566,
+      "improvement_mean": -0.010984840372141313,
+      "details": [
+        {
+          "dataset": "Hadoop",
+          "k_shot": 5,
+          "seed": 42,
+          "test_size": 200,
+          "use_balanced": false,
+          "train_class_counts": {
+            "0": 1586,
+            "1": 23874
+          },
+          "baselines": {
+            "DeepLog": {
+              "precision": 0.5869565217391305,
+              "recall": 0.54,
+              "f1": 0.5625,
+              "accuracy": 0.58,
+              "false_alarm_rate": 0.38
+            },
+            "LogAnomaly": {
+              "precision": 0.5983606557377049,
+              "recall": 0.73,
+              "f1": 0.6576576576576577,
+              "accuracy": 0.62,
+              "false_alarm_rate": 0.49
+            },
+            "LogRobust": {
+              "precision": 0.7238095238095238,
+              "recall": 0.76,
+              "f1": 0.7414634146341463,
+              "accuracy": 0.735,
+              "false_alarm_rate": 0.29
+            }
+          },
+          "our_method": {
+            "single_detectors": {
+              "protonet": {
+                "precision": 0.6343283582089553,
+                "recall": 0.85,
+                "f1": 0.7264957264957265,
+                "accuracy": 0.68,
+                "false_alarm_rate": 0.49
+              },
+              "bilstm": {
+                "precision": 0.6122448979591837,
+                "recall": 0.9,
+                "f1": 0.728744939271255,
+                "accuracy": 0.665,
+                "false_alarm_rate": 0.57
+              },
+              "cnn": {
+                "precision": 0.6444444444444445,
+                "recall": 0.87,
+                "f1": 0.7404255319148936,
+                "accuracy": 0.695,
+                "false_alarm_rate": 0.48
+              }
+            },
+            "best_single": {
+              "name": "cnn",
+              "f1": 0.7404255319148936
+            },
+            "selective_ensemble": {
+              "precision": 0.6323529411764706,
+              "recall": 0.86,
+              "f1": 0.7288135593220338,
+              "accuracy": 0.68,
+              "false_alarm_rate": 0.5
+            }
+          },
+          "comparison": {
+            "best_sota_f1": 0.7414634146341463,
+            "best_sota_name": "LogRobust",
+            "improvement_vs_sota": -0.01264985531211249
+          }
+        },
+        {
+          "dataset": "Hadoop",
+          "k_shot": 5,
+          "seed": 123,
+          "test_size": 200,
+          "use_balanced": false,
+          "train_class_counts": {
+            "0": 1598,
+            "1": 23862
+          },
+          "baselines": {
+            "DeepLog": {
+              "precision": 0.39603960396039606,
+              "recall": 0.4,
+              "f1": 0.39800995024875624,
+              "accuracy": 0.395,
+              "false_alarm_rate": 0.61
+            },
+            "LogAnomaly": {
+              "precision": 0.6056338028169014,
+              "recall": 0.86,
+              "f1": 0.7107438016528925,
+              "accuracy": 0.65,
+              "false_alarm_rate": 0.56
+            },
+            "LogRobust": {
+              "precision": 0.9692307692307692,
+              "recall": 0.63,
+              "f1": 0.7636363636363637,
+              "accuracy": 0.805,
+              "false_alarm_rate": 0.02
+            }
+          },
+          "our_method": {
+            "single_detectors": {
+              "protonet": {
+                "precision": 0.9696969696969697,
+                "recall": 0.64,
+                "f1": 0.7710843373493976,
+                "accuracy": 0.81,
+                "false_alarm_rate": 0.02
+              },
+              "bilstm": {
+                "precision": 0.88,
+                "recall": 0.66,
+                "f1": 0.7542857142857143,
+                "accuracy": 0.785,
+                "false_alarm_rate": 0.09
+              },
+              "cnn": {
+                "precision": 0.9841269841269841,
+                "recall": 0.62,
+                "f1": 0.7607361963190185,
+                "accuracy": 0.805,
+                "false_alarm_rate": 0.01
+              }
+            },
+            "best_single": {
+              "name": "protonet",
+              "f1": 0.7710843373493976
+            },
+            "selective_ensemble": {
+              "precision": 0.9696969696969697,
+              "recall": 0.64,
+              "f1": 0.7710843373493976,
+              "accuracy": 0.81,
+              "false_alarm_rate": 0.02
+            }
+          },
+          "comparison": {
+            "best_sota_f1": 0.7636363636363637,
+            "best_sota_name": "LogRobust",
+            "improvement_vs_sota": 0.007447973713033962
+          }
+        },
+        {
+          "dataset": "Hadoop",
+          "k_shot": 5,
+          "seed": 456,
+          "test_size": 200,
+          "use_balanced": false,
+          "train_class_counts": {
+            "0": 1615,
+            "1": 23845
+          },
+          "baselines": {
+            "DeepLog": {
+              "precision": 0.550561797752809,
+              "recall": 0.49,
+              "f1": 0.5185185185185185,
+              "accuracy": 0.545,
+              "false_alarm_rate": 0.4
+            },
+            "LogAnomaly": {
+              "precision": 0.6836734693877551,
+              "recall": 0.67,
+              "f1": 0.6767676767676768,
+              "accuracy": 0.68,
+              "false_alarm_rate": 0.31
+            },
+            "LogRobust": {
+              "precision": 0.6528925619834711,
+              "recall": 0.79,
+              "f1": 0.7149321266968326,
+              "accuracy": 0.685,
+              "false_alarm_rate": 0.42
+            }
+          },
+          "our_method": {
+            "single_detectors": {
+              "protonet": {
+                "precision": 0.7204301075268817,
+                "recall": 0.67,
+                "f1": 0.694300518134715,
+                "accuracy": 0.705,
+                "false_alarm_rate": 0.26
+              },
+              "bilstm": {
+                "precision": 0.7608695652173914,
+                "recall": 0.7,
+                "f1": 0.7291666666666666,
+                "accuracy": 0.74,
+                "false_alarm_rate": 0.22
+              },
+              "cnn": {
+                "precision": 0.7127659574468085,
+                "recall": 0.67,
+                "f1": 0.6907216494845361,
+                "accuracy": 0.7,
+                "false_alarm_rate": 0.27
+              }
+            },
+            "best_single": {
+              "name": "bilstm",
+              "f1": 0.7291666666666666
+            },
+            "selective_ensemble": {
+              "precision": 0.7052631578947368,
+              "recall": 0.67,
+              "f1": 0.6871794871794872,
+              "accuracy": 0.695,
+              "false_alarm_rate": 0.28
+            }
+          },
+          "comparison": {
+            "best_sota_f1": 0.7149321266968326,
+            "best_sota_name": "LogRobust",
+            "improvement_vs_sota": -0.027752639517345412
+          }
+        }
+      ],
+      "per_seed_best_improvement_mean": -0.010984840372141313
+    }
+  },
+  "balanced": {
+    "HDFS": {
+      "f1_mean": 0.6177949626156631,
+      "f1_std": 0.04061481721025405,
+      "improvement_mean": 0.019422288922895437,
+      "details": [
+        {
+          "dataset": "HDFS",
+          "k_shot": 5,
+          "seed": 42,
+          "test_size": 200,
+          "use_balanced": true,
+          "train_class_counts": {
+            "0": 390681,
+            "1": 11862
+          },
+          "baselines": {
+            "DeepLog": {
+              "precision": 0.5652173913043478,
+              "recall": 0.13,
+              "f1": 0.21138211382113822,
+              "accuracy": 0.515,
+              "false_alarm_rate": 0.1
+            },
+            "LogAnomaly": {
+              "precision": 0.5,
+              "recall": 0.7,
+              "f1": 0.5833333333333334,
+              "accuracy": 0.5,
+              "false_alarm_rate": 0.7
+            },
+            "LogRobust": {
+              "precision": 0.5153374233128835,
+              "recall": 0.84,
+              "f1": 0.6387832699619772,
+              "accuracy": 0.525,
+              "false_alarm_rate": 0.79
+            }
+          },
+          "our_method": {
+            "single_detectors": {
+              "balanced_protonet": {
+                "precision": 0.5,
+                "recall": 1.0,
+                "f1": 0.6666666666666666,
+                "accuracy": 0.5,
+                "false_alarm_rate": 1.0
+              },
+              "balanced_bilstm": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0,
+                "accuracy": 0.5,
+                "false_alarm_rate": 0.0
+              },
+              "balanced_cnn": {
+                "precision": 0.5465116279069767,
+                "recall": 0.94,
+                "f1": 0.6911764705882353,
+                "accuracy": 0.58,
+                "false_alarm_rate": 0.78
+              }
+            },
+            "best_single": {
+              "name": "balanced_cnn",
+              "f1": 0.6911764705882353
+            },
+            "selective_ensemble": {
+              "precision": 0.5206611570247934,
+              "recall": 0.63,
+              "f1": 0.5701357466063348,
+              "accuracy": 0.525,
+              "false_alarm_rate": 0.58
+            }
+          },
+          "comparison": {
+            "best_sota_f1": 0.6387832699619772,
+            "best_sota_name": "LogRobust",
+            "improvement_vs_sota": -0.06864752335564239
+          }
+        },
+        {
+          "dataset": "HDFS",
+          "k_shot": 5,
+          "seed": 123,
+          "test_size": 200,
+          "use_balanced": true,
+          "train_class_counts": {
+            "0": 390694,
+            "1": 11849
+          },
+          "baselines": {
+            "DeepLog": {
+              "precision": 0.6923076923076923,
+              "recall": 0.18,
+              "f1": 0.2857142857142857,
+              "accuracy": 0.55,
+              "false_alarm_rate": 0.08
+            },
+            "LogAnomaly": {
+              "precision": 0.7361111111111112,
+              "recall": 0.53,
+              "f1": 0.6162790697674418,
+              "accuracy": 0.67,
+              "false_alarm_rate": 0.19
+            },
+            "LogRobust": {
+              "precision": 0.4777777777777778,
+              "recall": 0.43,
+              "f1": 0.45263157894736844,
+              "accuracy": 0.48,
+              "false_alarm_rate": 0.47
+            }
+          },
+          "our_method": {
+            "single_detectors": {
+              "balanced_protonet": {
+                "precision": 0.5,
+                "recall": 1.0,
+                "f1": 0.6666666666666666,
+                "accuracy": 0.5,
+                "false_alarm_rate": 1.0
+              },
+              "balanced_bilstm": {
+                "precision": 0.46258503401360546,
+                "recall": 0.68,
+                "f1": 0.5506072874493927,
+                "accuracy": 0.445,
+                "false_alarm_rate": 0.79
+              },
+              "balanced_cnn": {
+                "precision": 0.5905511811023622,
+                "recall": 0.75,
+                "f1": 0.6607929515418502,
+                "accuracy": 0.615,
+                "false_alarm_rate": 0.52
+              }
+            },
+            "best_single": {
+              "name": "balanced_protonet",
+              "f1": 0.6666666666666666
+            },
+            "selective_ensemble": {
+              "precision": 0.5655172413793104,
+              "recall": 0.82,
+              "f1": 0.6693877551020408,
+              "accuracy": 0.595,
+              "false_alarm_rate": 0.63
+            }
+          },
+          "comparison": {
+            "best_sota_f1": 0.6162790697674418,
+            "best_sota_name": "LogAnomaly",
+            "improvement_vs_sota": 0.053108685334599004
+          }
+        },
+        {
+          "dataset": "HDFS",
+          "k_shot": 5,
+          "seed": 456,
+          "test_size": 200,
+          "use_balanced": true,
+          "train_class_counts": {
+            "0": 390757,
+            "1": 11786
+          },
+          "baselines": {
+            "DeepLog": {
+              "precision": 0.6666666666666666,
+              "recall": 0.06,
+              "f1": 0.11009174311926606,
+              "accuracy": 0.515,
+              "false_alarm_rate": 0.03
+            },
+            "LogAnomaly": {
+              "precision": 0.6794871794871795,
+              "recall": 0.53,
+              "f1": 0.5955056179775281,
+              "accuracy": 0.64,
+              "false_alarm_rate": 0.25
+            },
+            "LogRobust": {
+              "precision": 0.8181818181818182,
+              "recall": 0.09,
+              "f1": 0.16216216216216217,
+              "accuracy": 0.535,
+              "false_alarm_rate": 0.02
+            }
+          },
+          "our_method": {
+            "single_detectors": {
+              "balanced_protonet": {
+                "precision": 0.6029411764705882,
+                "recall": 0.82,
+                "f1": 0.6949152542372882,
+                "accuracy": 0.64,
+                "false_alarm_rate": 0.54
+              },
+              "balanced_bilstm": {
+                "precision": 0.4,
+                "recall": 0.02,
+                "f1": 0.0380952380952381,
+                "accuracy": 0.495,
+                "false_alarm_rate": 0.03
+              },
+              "balanced_cnn": {
+                "precision": 0.5723684210526315,
+                "recall": 0.87,
+                "f1": 0.6904761904761905,
+                "accuracy": 0.61,
+                "false_alarm_rate": 0.65
+              }
+            },
+            "best_single": {
+              "name": "balanced_protonet",
+              "f1": 0.6949152542372882
+            },
+            "selective_ensemble": {
+              "precision": 0.6078431372549019,
+              "recall": 0.62,
+              "f1": 0.6138613861386139,
+              "accuracy": 0.61,
+              "false_alarm_rate": 0.4
+            }
+          },
+          "comparison": {
+            "best_sota_f1": 0.5955056179775281,
+            "best_sota_name": "LogAnomaly",
+            "improvement_vs_sota": 0.01835576816108575
+          }
+        }
+      ],
+      "per_seed_best_improvement_mean": 0.0009389767133474539
+    },
+    "BGL": {
+      "f1_mean": 0.9120382901171079,
+      "f1_std": 0.026604503925433905,
+      "improvement_mean": 0.01540630275575905,
+      "details": [
+        {
+          "dataset": "BGL",
+          "k_shot": 5,
+          "seed": 42,
+          "test_size": 200,
+          "use_balanced": true,
+          "train_class_counts": {
+            "0": 307952,
+            "1": 24405
+          },
+          "baselines": {
+            "DeepLog": {
+              "precision": 0.17647058823529413,
+              "recall": 0.03,
+              "f1": 0.05128205128205128,
+              "accuracy": 0.445,
+              "false_alarm_rate": 0.14
+            },
+            "LogAnomaly": {
+              "precision": 0.9038461538461539,
+              "recall": 0.94,
+              "f1": 0.9215686274509803,
+              "accuracy": 0.92,
+              "false_alarm_rate": 0.1
+            },
+            "LogRobust": {
+              "precision": 0.979381443298969,
+              "recall": 0.95,
+              "f1": 0.9644670050761421,
+              "accuracy": 0.965,
+              "false_alarm_rate": 0.02
+            }
+          },
+          "our_method": {
+            "single_detectors": {
+              "balanced_protonet": {
+                "precision": 0.5409836065573771,
+                "recall": 0.99,
+                "f1": 0.6996466431095406,
+                "accuracy": 0.575,
+                "false_alarm_rate": 0.84
+              },
+              "balanced_bilstm": {
+                "precision": 1.0,
+                "recall": 0.77,
+                "f1": 0.8700564971751412,
+                "accuracy": 0.885,
+                "false_alarm_rate": 0.0
+              },
+              "balanced_cnn": {
+                "precision": 0.8608695652173913,
+                "recall": 0.99,
+                "f1": 0.9209302325581395,
+                "accuracy": 0.915,
+                "false_alarm_rate": 0.16
+              }
+            },
+            "best_single": {
+              "name": "balanced_cnn",
+              "f1": 0.9209302325581395
+            },
+            "selective_ensemble": {
+              "precision": 0.8958333333333334,
+              "recall": 0.86,
+              "f1": 0.8775510204081632,
+              "accuracy": 0.88,
+              "false_alarm_rate": 0.1
+            }
+          },
+          "comparison": {
+            "best_sota_f1": 0.9644670050761421,
+            "best_sota_name": "LogRobust",
+            "improvement_vs_sota": -0.0869159846679789
+          }
+        },
+        {
+          "dataset": "BGL",
+          "k_shot": 5,
+          "seed": 123,
+          "test_size": 200,
+          "use_balanced": true,
+          "train_class_counts": {
+            "0": 307835,
+            "1": 24522
+          },
+          "baselines": {
+            "DeepLog": {
+              "precision": 0.5606060606060606,
+              "recall": 0.74,
+              "f1": 0.6379310344827587,
+              "accuracy": 0.58,
+              "false_alarm_rate": 0.58
+            },
+            "LogAnomaly": {
+              "precision": 1.0,
+              "recall": 0.25,
+              "f1": 0.4,
+              "accuracy": 0.625,
+              "false_alarm_rate": 0.0
+            },
+            "LogRobust": {
+              "precision": 0.8818181818181818,
+              "recall": 0.97,
+              "f1": 0.9238095238095239,
+              "accuracy": 0.92,
+              "false_alarm_rate": 0.13
+            }
+          },
+          "our_method": {
+            "single_detectors": {
+              "balanced_protonet": {
+                "precision": 0.5988023952095808,
+                "recall": 1.0,
+                "f1": 0.7490636704119851,
+                "accuracy": 0.665,
+                "false_alarm_rate": 0.67
+              },
+              "balanced_bilstm": {
+                "precision": 0.8521739130434782,
+                "recall": 0.98,
+                "f1": 0.9116279069767442,
+                "accuracy": 0.905,
+                "false_alarm_rate": 0.17
+              },
+              "balanced_cnn": {
+                "precision": 0.9514563106796117,
+                "recall": 0.98,
+                "f1": 0.9655172413793104,
+                "accuracy": 0.965,
+                "false_alarm_rate": 0.05
+              }
+            },
+            "best_single": {
+              "name": "balanced_cnn",
+              "f1": 0.9655172413793104
+            },
+            "selective_ensemble": {
+              "precision": 0.9074074074074074,
+              "recall": 0.98,
+              "f1": 0.9423076923076923,
+              "accuracy": 0.94,
+              "false_alarm_rate": 0.1
+            }
+          },
+          "comparison": {
+            "best_sota_f1": 0.9238095238095239,
+            "best_sota_name": "LogRobust",
+            "improvement_vs_sota": 0.018498168498168432
+          }
+        },
+        {
+          "dataset": "BGL",
+          "k_shot": 5,
+          "seed": 456,
+          "test_size": 200,
+          "use_balanced": true,
+          "train_class_counts": {
+            "0": 307904,
+            "1": 24453
+          },
+          "baselines": {
+            "DeepLog": {
+              "precision": 0.25,
+              "recall": 0.02,
+              "f1": 0.037037037037037035,
+              "accuracy": 0.48,
+              "false_alarm_rate": 0.06
+            },
+            "LogAnomaly": {
+              "precision": 0.8205128205128205,
+              "recall": 0.96,
+              "f1": 0.8847926267281107,
+              "accuracy": 0.875,
+              "false_alarm_rate": 0.21
+            },
+            "LogRobust": {
+              "precision": 0.673469387755102,
+              "recall": 0.99,
+              "f1": 0.8016194331983806,
+              "accuracy": 0.755,
+              "false_alarm_rate": 0.48
+            }
+          },
+          "our_method": {
+            "single_detectors": {
+              "balanced_protonet": {
+                "precision": 0.5128205128205128,
+                "recall": 1.0,
+                "f1": 0.6779661016949152,
+                "accuracy": 0.525,
+                "false_alarm_rate": 0.95
+              },
+              "balanced_bilstm": {
+                "precision": 1.0,
+                "recall": 0.65,
+                "f1": 0.7878787878787878,
+                "accuracy": 0.825,
+                "false_alarm_rate": 0.0
+              },
+              "balanced_cnn": {
+                "precision": 0.9090909090909091,
+                "recall": 1.0,
+                "f1": 0.9523809523809523,
+                "accuracy": 0.95,
+                "false_alarm_rate": 0.1
+              }
+            },
+            "best_single": {
+              "name": "balanced_cnn",
+              "f1": 0.9523809523809523
+            },
+            "selective_ensemble": {
+              "precision": 0.9029126213592233,
+              "recall": 0.93,
+              "f1": 0.916256157635468,
+              "accuracy": 0.915,
+              "false_alarm_rate": 0.1
+            }
+          },
+          "comparison": {
+            "best_sota_f1": 0.8847926267281107,
+            "best_sota_name": "LogAnomaly",
+            "improvement_vs_sota": 0.03146353090735732
+          }
+        }
+      ],
+      "per_seed_best_improvement_mean": -0.012318095087484382
+    },
+    "OpenStack": {
+      "f1_mean": 0.9791682793012777,
+      "f1_std": 0.01904795178713231,
+      "improvement_mean": 0.031278163186862606,
+      "details": [
+        {
+          "dataset": "OpenStack",
+          "k_shot": 5,
+          "seed": 42,
+          "test_size": 200,
+          "use_balanced": true,
+          "train_class_counts": {
+            "0": 13263,
+            "1": 1283
+          },
+          "baselines": {
+            "DeepLog": {
+              "precision": 0.5063291139240507,
+              "recall": 0.8,
+              "f1": 0.6201550387596899,
+              "accuracy": 0.51,
+              "false_alarm_rate": 0.78
+            },
+            "LogAnomaly": {
+              "precision": 0.7592592592592593,
+              "recall": 0.41,
+              "f1": 0.5324675324675324,
+              "accuracy": 0.64,
+              "false_alarm_rate": 0.13
+            },
+            "LogRobust": {
+              "precision": 0.8333333333333334,
+              "recall": 1.0,
+              "f1": 0.9090909090909091,
+              "accuracy": 0.9,
+              "false_alarm_rate": 0.2
+            }
+          },
+          "our_method": {
+            "single_detectors": {
+              "balanced_protonet": {
+                "precision": 0.819672131147541,
+                "recall": 1.0,
+                "f1": 0.9009009009009009,
+                "accuracy": 0.89,
+                "false_alarm_rate": 0.22
+              },
+              "balanced_bilstm": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "accuracy": 1.0,
+                "false_alarm_rate": 0.0
+              },
+              "balanced_cnn": {
+                "precision": 0.6944444444444444,
+                "recall": 1.0,
+                "f1": 0.819672131147541,
+                "accuracy": 0.78,
+                "false_alarm_rate": 0.44
+              }
+            },
+            "best_single": {
+              "name": "balanced_bilstm",
+              "f1": 1.0
+            },
+            "selective_ensemble": {
+              "precision": 0.9803921568627451,
+              "recall": 1.0,
+              "f1": 0.9900990099009901,
+              "accuracy": 0.99,
+              "false_alarm_rate": 0.02
+            }
+          },
+          "comparison": {
+            "best_sota_f1": 0.9090909090909091,
+            "best_sota_name": "LogRobust",
+            "improvement_vs_sota": 0.08100810081008103
+          }
+        },
+        {
+          "dataset": "OpenStack",
+          "k_shot": 5,
+          "seed": 123,
+          "test_size": 200,
+          "use_balanced": true,
+          "train_class_counts": {
+            "0": 13230,
+            "1": 1316
+          },
+          "baselines": {
+            "DeepLog": {
+              "precision": 0.4425287356321839,
+              "recall": 0.77,
+              "f1": 0.5620437956204379,
+              "accuracy": 0.4,
+              "false_alarm_rate": 0.97
+            },
+            "LogAnomaly": {
+              "precision": 0.9629629629629629,
+              "recall": 0.26,
+              "f1": 0.4094488188976378,
+              "accuracy": 0.625,
+              "false_alarm_rate": 0.01
+            },
+            "LogRobust": {
+              "precision": 0.8771929824561403,
+              "recall": 1.0,
+              "f1": 0.9345794392523364,
+              "accuracy": 0.93,
+              "false_alarm_rate": 0.14
+            }
+          },
+          "our_method": {
+            "single_detectors": {
+              "balanced_protonet": {
+                "precision": 0.8620689655172413,
+                "recall": 1.0,
+                "f1": 0.9259259259259259,
+                "accuracy": 0.92,
+                "false_alarm_rate": 0.16
+              },
+              "balanced_bilstm": {
+                "precision": 0.9345794392523364,
+                "recall": 1.0,
+                "f1": 0.966183574879227,
+                "accuracy": 0.965,
+                "false_alarm_rate": 0.07
+              },
+              "balanced_cnn": {
+                "precision": 0.5952380952380952,
+                "recall": 1.0,
+                "f1": 0.746268656716418,
+                "accuracy": 0.66,
+                "false_alarm_rate": 0.68
+              }
+            },
+            "best_single": {
+              "name": "balanced_bilstm",
+              "f1": 0.966183574879227
+            },
+            "selective_ensemble": {
+              "precision": 0.9090909090909091,
+              "recall": 1.0,
+              "f1": 0.9523809523809523,
+              "accuracy": 0.95,
+              "false_alarm_rate": 0.1
+            }
+          },
+          "comparison": {
+            "best_sota_f1": 0.9345794392523364,
+            "best_sota_name": "LogRobust",
+            "improvement_vs_sota": 0.017801513128615887
+          }
+        },
+        {
+          "dataset": "OpenStack",
+          "k_shot": 5,
+          "seed": 456,
+          "test_size": 200,
+          "use_balanced": true,
+          "train_class_counts": {
+            "0": 13242,
+            "1": 1304
+          },
+          "baselines": {
+            "DeepLog": {
+              "precision": 0.5,
+              "recall": 0.87,
+              "f1": 0.635036496350365,
+              "accuracy": 0.5,
+              "false_alarm_rate": 0.87
+            },
+            "LogAnomaly": {
+              "precision": 0.6024096385542169,
+              "recall": 1.0,
+              "f1": 0.7518796992481203,
+              "accuracy": 0.67,
+              "false_alarm_rate": 0.66
+            },
+            "LogRobust": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0,
+              "false_alarm_rate": 0.0
+            }
+          },
+          "our_method": {
+            "single_detectors": {
+              "balanced_protonet": {
+                "precision": 0.9900990099009901,
+                "recall": 1.0,
+                "f1": 0.9950248756218906,
+                "accuracy": 0.995,
+                "false_alarm_rate": 0.01
+              },
+              "balanced_bilstm": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "accuracy": 1.0,
+                "false_alarm_rate": 0.0
+              },
+              "balanced_cnn": {
+                "precision": 0.7874015748031497,
+                "recall": 1.0,
+                "f1": 0.8810572687224669,
+                "accuracy": 0.865,
+                "false_alarm_rate": 0.27
+              }
+            },
+            "best_single": {
+              "name": "balanced_bilstm",
+              "f1": 1.0
+            },
+            "selective_ensemble": {
+              "precision": 0.9900990099009901,
+              "recall": 1.0,
+              "f1": 0.9950248756218906,
+              "accuracy": 0.995,
+              "false_alarm_rate": 0.01
+            }
+          },
+          "comparison": {
+            "best_sota_f1": 1.0,
+            "best_sota_name": "LogRobust",
+            "improvement_vs_sota": -0.00497512437810943
+          }
+        }
+      ],
+      "per_seed_best_improvement_mean": 0.031278163186862495
+    },
+    "Hadoop": {
+      "f1_mean": 0.7428876221425996,
+      "f1_std": 0.010570046277721493,
+      "improvement_mean": 0.0028769871534854996,
+      "details": [
+        {
+          "dataset": "Hadoop",
+          "k_shot": 5,
+          "seed": 42,
+          "test_size": 200,
+          "use_balanced": true,
+          "train_class_counts": {
+            "0": 1586,
+            "1": 23874
+          },
+          "baselines": {
+            "DeepLog": {
+              "precision": 0.5869565217391305,
+              "recall": 0.54,
+              "f1": 0.5625,
+              "accuracy": 0.58,
+              "false_alarm_rate": 0.38
+            },
+            "LogAnomaly": {
+              "precision": 0.5983606557377049,
+              "recall": 0.73,
+              "f1": 0.6576576576576577,
+              "accuracy": 0.62,
+              "false_alarm_rate": 0.49
+            },
+            "LogRobust": {
+              "precision": 0.7238095238095238,
+              "recall": 0.76,
+              "f1": 0.7414634146341463,
+              "accuracy": 0.735,
+              "false_alarm_rate": 0.29
+            }
+          },
+          "our_method": {
+            "single_detectors": {
+              "balanced_protonet": {
+                "precision": 0.9154929577464789,
+                "recall": 0.65,
+                "f1": 0.7602339181286549,
+                "accuracy": 0.795,
+                "false_alarm_rate": 0.06
+              },
+              "balanced_bilstm": {
+                "precision": 0.5333333333333333,
+                "recall": 0.96,
+                "f1": 0.6857142857142857,
+                "accuracy": 0.56,
+                "false_alarm_rate": 0.84
+              },
+              "balanced_cnn": {
+                "precision": 0.8904109589041096,
+                "recall": 0.65,
+                "f1": 0.7514450867052023,
+                "accuracy": 0.785,
+                "false_alarm_rate": 0.08
+              }
+            },
+            "best_single": {
+              "name": "balanced_protonet",
+              "f1": 0.7602339181286549
+            },
+            "selective_ensemble": {
+              "precision": 0.8292682926829268,
+              "recall": 0.68,
+              "f1": 0.7472527472527473,
+              "accuracy": 0.77,
+              "false_alarm_rate": 0.14
+            }
+          },
+          "comparison": {
+            "best_sota_f1": 0.7414634146341463,
+            "best_sota_name": "LogRobust",
+            "improvement_vs_sota": 0.005789332618600929
+          }
+        },
+        {
+          "dataset": "Hadoop",
+          "k_shot": 5,
+          "seed": 123,
+          "test_size": 200,
+          "use_balanced": true,
+          "train_class_counts": {
+            "0": 1598,
+            "1": 23862
+          },
+          "baselines": {
+            "DeepLog": {
+              "precision": 0.39603960396039606,
+              "recall": 0.4,
+              "f1": 0.39800995024875624,
+              "accuracy": 0.395,
+              "false_alarm_rate": 0.61
+            },
+            "LogAnomaly": {
+              "precision": 0.6056338028169014,
+              "recall": 0.86,
+              "f1": 0.7107438016528925,
+              "accuracy": 0.65,
+              "false_alarm_rate": 0.56
+            },
+            "LogRobust": {
+              "precision": 0.9692307692307692,
+              "recall": 0.63,
+              "f1": 0.7636363636363637,
+              "accuracy": 0.805,
+              "false_alarm_rate": 0.02
+            }
+          },
+          "our_method": {
+            "single_detectors": {
+              "balanced_protonet": {
+                "precision": 1.0,
+                "recall": 0.6,
+                "f1": 0.75,
+                "accuracy": 0.8,
+                "false_alarm_rate": 0.0
+              },
+              "balanced_bilstm": {
+                "precision": 0.7976190476190477,
+                "recall": 0.67,
+                "f1": 0.7282608695652174,
+                "accuracy": 0.75,
+                "false_alarm_rate": 0.17
+              },
+              "balanced_cnn": {
+                "precision": 0.9838709677419355,
+                "recall": 0.61,
+                "f1": 0.7530864197530864,
+                "accuracy": 0.8,
+                "false_alarm_rate": 0.01
+              }
+            },
+            "best_single": {
+              "name": "balanced_cnn",
+              "f1": 0.7530864197530864
+            },
+            "selective_ensemble": {
+              "precision": 0.9838709677419355,
+              "recall": 0.61,
+              "f1": 0.7530864197530864,
+              "accuracy": 0.8,
+              "false_alarm_rate": 0.01
+            }
+          },
+          "comparison": {
+            "best_sota_f1": 0.7636363636363637,
+            "best_sota_name": "LogRobust",
+            "improvement_vs_sota": -0.010549943883277235
+          }
+        },
+        {
+          "dataset": "Hadoop",
+          "k_shot": 5,
+          "seed": 456,
+          "test_size": 200,
+          "use_balanced": true,
+          "train_class_counts": {
+            "0": 1615,
+            "1": 23845
+          },
+          "baselines": {
+            "DeepLog": {
+              "precision": 0.550561797752809,
+              "recall": 0.49,
+              "f1": 0.5185185185185185,
+              "accuracy": 0.545,
+              "false_alarm_rate": 0.4
+            },
+            "LogAnomaly": {
+              "precision": 0.6836734693877551,
+              "recall": 0.67,
+              "f1": 0.6767676767676768,
+              "accuracy": 0.68,
+              "false_alarm_rate": 0.31
+            },
+            "LogRobust": {
+              "precision": 0.6528925619834711,
+              "recall": 0.79,
+              "f1": 0.7149321266968326,
+              "accuracy": 0.685,
+              "false_alarm_rate": 0.42
+            }
+          },
+          "our_method": {
+            "single_detectors": {
+              "balanced_protonet": {
+                "precision": 0.9142857142857143,
+                "recall": 0.32,
+                "f1": 0.4740740740740741,
+                "accuracy": 0.645,
+                "false_alarm_rate": 0.03
+              },
+              "balanced_bilstm": {
+                "precision": 0.8313253012048193,
+                "recall": 0.69,
+                "f1": 0.7540983606557377,
+                "accuracy": 0.775,
+                "false_alarm_rate": 0.14
+              },
+              "balanced_cnn": {
+                "precision": 0.9384615384615385,
+                "recall": 0.61,
+                "f1": 0.7393939393939394,
+                "accuracy": 0.785,
+                "false_alarm_rate": 0.04
+              }
+            },
+            "best_single": {
+              "name": "balanced_bilstm",
+              "f1": 0.7540983606557377
+            },
+            "selective_ensemble": {
+              "precision": 0.863013698630137,
+              "recall": 0.63,
+              "f1": 0.7283236994219653,
+              "accuracy": 0.765,
+              "false_alarm_rate": 0.1
+            }
+          },
+          "comparison": {
+            "best_sota_f1": 0.7149321266968326,
+            "best_sota_name": "LogRobust",
+            "improvement_vs_sota": 0.013391572725132694
+          }
+        }
+      ],
+      "per_seed_best_improvement_mean": 0.0028769871534854627
+    }
+  },
+  "comparison": {
+    "HDFS": {
+      "balanced_improvement": 0.03118489515004097,
+      "original_f1": 0.5866100674656222,
+      "balanced_f1": 0.6177949626156631,
+      "best_baseline_name": "LogAnomaly",
+      "best_baseline_f1": 0.5983726736927677,
+      "baseline_stats": {
+        "DeepLog": {
+          "f1_mean": 0.20239604755156335,
+          "f1_std": 0.07197861444964407
+        },
+        "LogAnomaly": {
+          "f1_mean": 0.5983726736927677,
+          "f1_std": 0.013601970289928638
+        },
+        "LogRobust": {
+          "f1_mean": 0.41785900369050255,
+          "f1_std": 0.1961271170993896
+        }
+      },
+      "original_gap_vs_best_baseline": -0.011762606227145533,
+      "balanced_gap_vs_best_baseline": 0.019422288922895437
+    },
+    "BGL": {
+      "balanced_improvement": -0.03225490360016958,
+      "original_f1": 0.9442931937172775,
+      "balanced_f1": 0.9120382901171079,
+      "best_baseline_name": "LogRobust",
+      "best_baseline_f1": 0.8966319873613489,
+      "baseline_stats": {
+        "DeepLog": {
+          "f1_mean": 0.24208337426728233,
+          "f1_std": 0.2799669714820668
+        },
+        "LogAnomaly": {
+          "f1_mean": 0.7354537513930303,
+          "f1_std": 0.23767629674276855
+        },
+        "LogRobust": {
+          "f1_mean": 0.8966319873613489,
+          "f1_std": 0.06920403062522004
+        }
+      },
+      "original_gap_vs_best_baseline": 0.04766120635592863,
+      "balanced_gap_vs_best_baseline": 0.01540630275575905
+    },
+    "OpenStack": {
+      "balanced_improvement": -0.019173345906019157,
+      "original_f1": 0.9983416252072969,
+      "balanced_f1": 0.9791682793012777,
+      "best_baseline_name": "LogRobust",
+      "best_baseline_f1": 0.9478901161144151,
+      "baseline_stats": {
+        "DeepLog": {
+          "f1_mean": 0.6057451102434975,
+          "f1_std": 0.03149304812011165
+        },
+        "LogAnomaly": {
+          "f1_mean": 0.5645986835377635,
+          "f1_std": 0.14163105851995675
+        },
+        "LogRobust": {
+          "f1_mean": 0.9478901161144151,
+          "f1_std": 0.038288347151357933
+        }
+      },
+      "original_gap_vs_best_baseline": 0.05045150909288176,
+      "balanced_gap_vs_best_baseline": 0.031278163186862606
+    },
+    "Hadoop": {
+      "balanced_improvement": 0.013861827525626813,
+      "original_f1": 0.7290257946169728,
+      "balanced_f1": 0.7428876221425996,
+      "best_baseline_name": "LogRobust",
+      "best_baseline_f1": 0.7400106349891141,
+      "baseline_stats": {
+        "DeepLog": {
+          "f1_mean": 0.4930094895890916,
+          "f1_std": 0.06953309540299696
+        },
+        "LogAnomaly": {
+          "f1_mean": 0.681723045359409,
+          "f1_std": 0.021953760945536506
+        },
+        "LogRobust": {
+          "f1_mean": 0.7400106349891141,
+          "f1_std": 0.019909940573965567
+        }
+      },
+      "original_gap_vs_best_baseline": -0.010984840372141313,
+      "balanced_gap_vs_best_baseline": 0.0028769871534854996
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "package_date": "2026-05-02",
+  "raw_data_included": false,
+  "raw_data_reason": "Full public third-party log datasets are not redistributed because they may be large and governed by the original providers' terms.",
+  "formal_result_file": "outputs/balanced_4dataset_rerun.json",
+  "protocol": {
+    "k_shot": 5,
+    "seeds": [42, 123, 456],
+    "test_size": 200,
+    "metric": "F1"
+  },
+  "datasets": {
+    "BGL": {
+      "sequences": 474795,
+      "normal": 439820,
+      "anomaly": 34975,
+      "normal_to_anomaly_ratio": 12.5753,
+      "label_rule": "First token '-' is normal; any other first token is anomaly."
+    },
+    "HDFS": {
+      "sequences": 575061,
+      "normal": 558223,
+      "anomaly": 16838,
+      "normal_to_anomaly_ratio": 33.1526,
+      "label_rule": "Block labels are read from preprocessed/anomaly_label.csv."
+    },
+    "OpenStack": {
+      "sequences": 20779,
+      "normal": 18937,
+      "anomaly": 1842,
+      "normal_to_anomaly_ratio": 10.2807,
+      "label_rule": "Normal and abnormal sequences are loaded from separate files."
+    },
+    "Hadoop": {
+      "sequences": 36371,
+      "normal": 2286,
+      "anomaly": 34085,
+      "normal_to_anomaly_ratio": 0.0671,
+      "label_rule": "Normal application IDs are listed in src/data/loader.py; all other loaded application directories are treated as anomaly."
+    }
+  }
+}
