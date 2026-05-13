@@ -41,8 +41,6 @@ These are mean F1 scores over three random seeds. The standard deviations report
 | OpenStack | LogRobust | 0.9479 (0.0383) | 0.9983 (0.0023) | 0.9792 (0.0190) | +5.05 | +3.13 |
 | Hadoop | LogRobust | 0.7400 (0.0199) | 0.7290 (0.0343) | 0.7429 (0.0106) | -1.10 | +0.29 |
 
-The Hadoop balanced margin is small and should be interpreted cautiously.
-
 ## Installation
 
 Python 3.10 or later is recommended.
